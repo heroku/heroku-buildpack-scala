@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+* Stop exporting the `JAVA_TOOL_OPTIONS` config var to the build. Use `SBT_OPTS` for JVM options that sbt needs at build time. ([#361](https://github.com/heroku/heroku-buildpack-scala/pull/361))
 
 ## [v109] - 2026-11-13
 
