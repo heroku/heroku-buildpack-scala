@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+
+## [v110] - 2026-12-02
+
 * Stop exporting the `JAVA_TOOL_OPTIONS` config var to the build. Use `SBT_OPTS` for JVM options that sbt needs at build time. ([#361](https://github.com/heroku/heroku-buildpack-scala/pull/361))
 
 ## [v109] - 2026-11-13
@@ -206,7 +209,8 @@
 * Upgrade to `sbt` `0.13.7` launcher.
 * Allow for customized jvm-common package.
 
-[unreleased]: https://github.com/heroku/heroku-buildpack-scala/compare/v109...main
+[unreleased]: https://github.com/heroku/heroku-buildpack-scala/compare/v110...main
+[v110]: https://github.com/heroku/heroku-buildpack-scala/compare/v109...v110
 [v109]: https://github.com/heroku/heroku-buildpack-scala/compare/v108...v109
 [v108]: https://github.com/heroku/heroku-buildpack-scala/compare/v107...v108
 [v107]: https://github.com/heroku/heroku-buildpack-scala/compare/v106...v107
